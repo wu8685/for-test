@@ -1,0 +1,14 @@
+README.md
+  h_f8219ca6f114c2 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ccaa43fd3af0df44e95417374b141698757cd77c",
+  "prompts": {},
+  "humans": {
+    "h_f8219ca6f114c2": {
+      "author": "wu8685 <optimuswu8685@gmail.com>"
+    }
+  }
+}
